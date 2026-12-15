@@ -7,13 +7,13 @@
 
 ## At a glance
 
-| | |
-|---|---|
-| 🏥 **Devices** | **Zeiss** (Cirrus, Plex Elite) · **Heidelberg** Spectralis · **Topcon** · **Optovue** · **Bioptigen** · **Intalight** |
-| 📁 **File formats** | **DICOM** · **E2E** · **FDS / FDA** · **OCT** · **IMG** · **AVI** · **TIFF** |
-| 🧬 **Layers segmented** | **7 boundaries:** ILM · RNFL · INL · OPL · RPE · BM · **CSI** (choroid–sclera) |
-| 📊 **Analyses** | **GA** · **Drusen** · **Choroid** thickness & CVI · **Outer retina** · **Hyper-reflective foci** · **Choriocapillaris** flow deficits |
-| ⚡ **Runs on** | **NVIDIA GPU** or **CPU** · Java, Python and CUDA bundled — **nothing else to install** |
+<table>
+<tr><td><b>🏥 Devices</b></td><td><b>Zeiss</b> (Cirrus, Plex Elite) · <b>Heidelberg</b> Spectralis · <b>Topcon</b> · <b>Optovue</b> · <b>Bioptigen</b> · <b>Intalight</b></td></tr>
+<tr><td><b>📁 File formats</b></td><td><b>DICOM</b> · <b>E2E</b> · <b>FDS / FDA</b> · <b>OCT</b> · <b>IMG</b> · <b>AVI</b> · <b>TIFF</b></td></tr>
+<tr><td><b>🧬 Layers segmented</b></td><td><b>7 boundaries:</b> ILM · RNFL · INL · OPL · RPE · BM · <b>CSI</b> (choroid–sclera)</td></tr>
+<tr><td><b>📊 Analyses</b></td><td><b>GA</b> · <b>Drusen</b> · <b>Choroid</b> thickness & CVI · <b>Outer retina</b> · <b>Hyper-reflective foci</b> · <b>Choriocapillaris</b> flow deficits</td></tr>
+<tr><td><b>⚡ Runs on</b></td><td><b>NVIDIA GPU</b> or <b>CPU</b> · Java, Python and CUDA bundled — <b>nothing else to install</b></td></tr>
+</table>
 
 ## Key features
 
