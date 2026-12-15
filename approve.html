@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>OCTNexus request</title><link rel="stylesheet" href="site.css"><script src="site.js"></script></head>
+<body>
+<h1>OCTNexus download request</h1>
+<p id="message" class="message">Working…</p>
+<script>
+var message = document.getElementById('message');
+octnexusCall({action: 'download_decide', e: octnexusParam('e'), ok: octnexusParam('ok'), sig: octnexusParam('sig')})
+  .then(function (reply) { message.textContent = reply.message; })
+  .catch(function (error) { message.className = 'message error'; message.textContent = error.message; });
+</script>
+</body></html>

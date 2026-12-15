@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Download OCTNexus</title><link rel="stylesheet" href="site.css"><script src="site.js"></script></head>
+<body>
+<h1>Download OCTNexus</h1>
+<p>Fill in this form. Once your request is approved, you will receive an email with a download link.</p>
+<form id="form">
+  <label for="name">Name</label><input id="name" required maxlength="200">
+  <label for="email">Email</label><input id="email" type="email" required maxlength="200">
+  <label for="affiliation">Institution</label><input id="affiliation" maxlength="200">
+  <label for="purpose">Intended use</label><textarea id="purpose" rows="3" maxlength="1000"></textarea>
+  <button id="send">Request download</button>
+</form>
+<p id="message" class="message"></p>
+<script>
+document.getElementById('form').addEventListener('submit', function (event) {
+  event.preventDefault();
+  var form = this, button = document.getElementById('send'), message = document.getElementById('message');
+  button.disabled = true; message.className = 'message'; message.textContent = 'Sending…';
+  function value(id) { return document.getElementById(id).value; }
+  octnexusCall({action: 'download_request', name: value('name'), email: value('email'),
+                affiliation: value('affiliation'), purpose: value('purpose')})
+    .then(function (reply) { message.textContent = reply.message; form.style.display = 'none'; })
+    .catch(function (error) { message.className = 'message error'; message.textContent = error.message; button.disabled = false; });
+});
+</script>
+</body></html>
