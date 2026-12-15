@@ -3,7 +3,7 @@
 <h3 align="center">AI segmentation and quantitative analysis of retinal and choroidal OCT &amp; OCTA scans</h3>
 <p align="center"><b>From raw scan to layers, en-face maps and measurements, in one Windows app.</b></p>
 
-<p align="center"><a href="https://script.google.com/macros/s/AKfycbzzxHsWQQ5liiECFxbX4nUsCAix-M44_p1_PGh-ao6yeHBpzF7bjEHPrwV9irS9sODWkg/exec"><img src="images/download.png" alt="Download OCTNexus" width="360"></a><br><sub>Free on request · Windows 10/11 · link emailed once approved</sub></p>
+<p align="center"><a href="https://script.google.com/macros/s/AKfycbzzxHsWQQ5liiECFxbX4nUsCAix-M44_p1_PGh-ao6yeHBpzF7bjEHPrwV9irS9sODWkg/exec"><img src="images/download.png" alt="Download OCTNexus" width="360"></a><br><sub>Available on request · Windows 10/11 · link emailed once approved</sub></p>
 
 ## At a glance
 
