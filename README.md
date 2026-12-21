@@ -34,8 +34,10 @@
 | ![Segmentation](images/segmentation.png) | ![Projection](images/projection.png) |
 | **GA detection** | **Choroidal analysis** |
 | ![GA detection](images/ga.png) | ![Choroidal analysis](images/choroid.png) |
-| **Drusen** | **Link & registration** |
-| ![Drusen](images/drusen.png) | ![Link](images/link.png) |
+| **Drusen** | **Hyper-reflective foci** |
+| ![Drusen](images/drusen.png) | ![Hyper-reflective foci](images/hrf.png) |
+| **Link & registration** | |
+| ![Link](images/link.png) | |
 
 ## Get started in 3 steps
 
