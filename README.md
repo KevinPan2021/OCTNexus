@@ -1,9 +1,9 @@
 <p align="center"><img src="images/banner.png" alt="OCTNexus — Retinal &amp; Choroidal Analysis" width="760"></p>
 
 <h3 align="center">AI segmentation and quantitative analysis of retinal and choroidal OCT &amp; OCTA scans</h3>
-<p align="center"><b>From raw scan to layers, en-face maps and measurements, in one Windows app.</b></p>
+<p align="center"><b>From raw scan to layers, en-face maps and measurements, for Windows and Mac.</b></p>
 
-<p align="center"><a href="https://kevinpan2021.github.io/OCTNexus/"><img src="images/download.png" alt="Download OCTNexus" width="360"></a><br><sub>Available on request · Windows 10/11 · link emailed once approved</sub></p>
+<p align="center"><a href="https://kevinpan2021.github.io/OCTNexus/"><img src="images/download.png" alt="Download OCTNexus" width="360"></a><br><sub>Available on request · Windows 10/11 · macOS (Apple Silicon) · links emailed once approved</sub></p>
 
 ## At a glance
 
@@ -12,7 +12,7 @@
 <tr><td><b>📁 File formats</b></td><td><b>DICOM</b> · <b>E2E</b> · <b>FDS / FDA</b> · <b>OCT</b> · <b>IMG</b> · <b>AVI</b> · <b>TIFF</b></td></tr>
 <tr><td><b>🧬 Layers segmented</b></td><td><b>7 boundaries:</b> ILM · RNFL · INL · OPL · RPE · BM · <b>CSI</b> (choroid–sclera)</td></tr>
 <tr><td><b>📊 Analyses</b></td><td><b>GA</b> · <b>Drusen</b> · <b>Choroid</b> thickness & CVI · <b>Outer retina</b> · <b>Hyper-reflective foci</b> · <b>Choriocapillaris</b> flow deficits</td></tr>
-<tr><td><b>⚡ Runs on</b></td><td><b>NVIDIA GPU</b> or <b>CPU</b> · Java, Python and CUDA bundled — <b>nothing else to install</b></td></tr>
+<tr><td><b>⚡ Runs on</b></td><td><b>Windows</b> with an <b>NVIDIA GPU</b> or <b>CPU</b> · <b>Mac</b> (Apple Silicon) on the <b>CPU</b> · everything bundled — <b>nothing else to install</b></td></tr>
 </table>
 
 ## Key features
@@ -25,7 +25,7 @@
 - 🩸 **OCTA** — custom slab projections and **choriocapillaris flow deficits**
 - 🔗 **Visit registration** — align repeat scans and devices onto one reference
 - 📤 **Export** — PNG maps, CSV tables, NumPy / MATLAB layers
-- 🔄 **Self-updating** — downloads only what changed
+- 🔄 **Self-updating** on Windows — downloads only what changed
 
 ## Screenshots
 
@@ -40,10 +40,12 @@
 ## Get started in 3 steps
 
 1. **Request** — click **Download OCTNexus** and fill in the short form.
-2. **Install** — open the emailed link, download the installer and double-click it (no administrator rights needed). If Windows says *"Windows protected your PC"*, choose **More info → Run anyway**.
+2. **Install** — open the emailed link for your computer.
+   - **Windows:** double-click the installer (no administrator rights needed). If Windows says *"Windows protected your PC"*, choose **More info → Run anyway**.
+   - **Mac:** open the downloaded file and drag OCTNexus to Applications. The first time you open it, choose **System Settings → Privacy & Security → Open Anyway**.
 3. **Analyse** — start OCTNexus, sign in with your email, import a folder of scans. A built-in **Tutorial** walks through every step.
 
-**Requirements:** Windows 10/11 64-bit · 16 GB RAM recommended · ~4 GB disk · optional NVIDIA GPU for speed
+**Requirements:** Windows 10/11 64-bit (optional NVIDIA GPU for speed) or a Mac with Apple Silicon · 16 GB RAM recommended · ~4 GB disk
 
 ## Contact
 

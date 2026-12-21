@@ -6,12 +6,15 @@
 <p id="message" class="message">Starting your download…</p>
 <p id="after" class="note" hidden>When the download finishes, double-click the file to install OCTNexus.
 If Windows warns about an unrecognized app, choose <b>More info</b>, then <b>Run anyway</b>.</p>
+<p id="after-mac" class="note" hidden>When the download finishes, open the file and drag OCTNexus to Applications.
+The first time you open it, choose <b>System Settings › Privacy &amp; Security › Open Anyway</b>.</p>
 <script>
 var message = document.getElementById('message');
-octnexusCall({action: 'download_link', d: octnexusParam('d')})
+var mac = octnexusParam('os') === 'mac';
+octnexusCall({action: 'download_link', d: octnexusParam('d'), os: mac ? 'mac' : ''})
   .then(function (reply) {
     message.textContent = 'Your download of ' + reply.name + ' (' + (reply.size / 1073741824).toFixed(2) + ' GB) has started.';
-    document.getElementById('after').hidden = false;
+    document.getElementById(mac ? 'after-mac' : 'after').hidden = false;
     location.href = reply.url;
   })
   .catch(function (error) { message.className = 'message error'; message.textContent = error.message; });
