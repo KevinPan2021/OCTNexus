@@ -29,15 +29,14 @@
 
 ## Screenshots
 
-| **Segmentation** | **Projection** |
-|:---:|:---:|
-| ![Segmentation](images/segmentation.png) | ![Projection](images/projection.png) |
-| **GA detection** | **Choroidal analysis** |
-| ![GA detection](images/ga.png) | ![Choroidal analysis](images/choroid.png) |
-| **Drusen** | **Hyper-reflective foci** |
-| ![Drusen](images/drusen.png) | ![Hyper-reflective foci](images/hrf.png) |
-| **Link & registration** | |
-| ![Link](images/link.png) | |
+<table>
+<tr><th width="50%">Segmentation</th><th width="50%">Projection</th></tr>
+<tr><td width="50%"><img src="images/segmentation.png" alt="Segmentation" width="100%"></td><td width="50%"><img src="images/projection.png" alt="Projection" width="100%"></td></tr>
+<tr><th width="50%">GA detection</th><th width="50%">Choroidal analysis</th></tr>
+<tr><td width="50%"><img src="images/ga.png" alt="GA detection" width="100%"></td><td width="50%"><img src="images/choroid.png" alt="Choroidal analysis" width="100%"></td></tr>
+<tr><th width="50%">Drusen</th><th width="50%">Hyper-reflective foci</th></tr>
+<tr><td width="50%"><img src="images/drusen.png" alt="Drusen" width="100%"></td><td width="50%"><img src="images/hrf.png" alt="Hyper-reflective foci" width="100%"></td></tr>
+</table>
 
 ## Get started in 3 steps
 
