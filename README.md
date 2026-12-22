@@ -5,6 +5,8 @@
 
 <p align="center"><a href="https://kevinpan2021.github.io/OCTNexus/"><img src="images/download.png" alt="Download OCTNexus" width="360"></a><br><sub>Available on request · Windows 10/11 · macOS (Apple Silicon) · links emailed once approved</sub></p>
 
+<p align="center"><a href="https://www.youtube.com/watch?v=gopjLRMOc8w"><img src="https://i.ytimg.com/vi/gopjLRMOc8w/maxresdefault.jpg" alt="Watch the video: Introducing OCTNexus" width="760"></a><br><a href="https://www.youtube.com/watch?v=gopjLRMOc8w"><b>▶ Watch: Introducing OCTNexus</b></a></p>
+
 ## At a glance
 
 <table>
